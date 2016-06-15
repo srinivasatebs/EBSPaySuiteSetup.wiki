@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/srinivasatebs/EBSPaySuiteSetup/wiki)
 
-**Getting Started with Admin Module**
+**[Getting Started with Admin Module](https://github.com/srinivasatebs/EBSPaySuiteSetup/wiki/Admin)
 
 * [User Group Security](https://github.com/srinivasatebs/EBSPaySuiteSetup/wiki/User-Group-Security)
 * [User Security](https://github.com/srinivasatebs/EBSPaySuiteSetup/wiki/User-Security)
